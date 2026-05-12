@@ -29,6 +29,7 @@ const PathFinderModal = lazy(() => import("./components/PathFinderModal"));
 const KeyboardShortcutsHelp = lazy(
   () => import("./components/KeyboardShortcutsHelp"),
 );
+const NeuroGrid = lazy(() => import("./components/NeuroGrid/NeuroGrid"));
 
 const DEMO_MODE = import.meta.env.VITE_DEMO_MODE === "true";
 const SESSION_TOKEN_KEY = "understand-anything-token";
@@ -583,6 +584,13 @@ function Dashboard({ accessToken }: { accessToken: string }) {
       {pathFinderOpen && (
         <Suspense fallback={null}>
           <PathFinderModal isOpen={pathFinderOpen} onClose={togglePathFinder} />
+        </Suspense>
+      )}
+
+      {/* neuroGrid voice agent — floating bottom-right. Mounted once the graph is loaded. */}
+      {graph && (
+        <Suspense fallback={null}>
+          <NeuroGrid />
         </Suspense>
       )}
     </div>
