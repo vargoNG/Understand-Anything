@@ -11,3 +11,4 @@ coverage/
 .worktrees/
 homepage/public/demo/
 .private/
+node-compile-cache/
