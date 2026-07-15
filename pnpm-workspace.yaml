@@ -2,3 +2,4 @@ packages:
   - 'understand-anything-plugin/packages/*'
   - 'understand-anything-plugin'
   - 'homepage'
+  - 'miso-ix'

@@ -1,0 +1,23 @@
+{
+  "name": "@understand-anything/miso-ix",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deterministic rules engine for the MISO BPM-015-r32 generator interconnection (IX) process: milestone payments, refund waterfall, network-upgrade cost allocation, site control, and cycle scheduling.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.1.0"
+  }
+}
